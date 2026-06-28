@@ -1,0 +1,87 @@
+ABC Technologies — Company Policy Document
+==========================================
+
+1. REFUND POLICY
+----------------
+ABC Technologies is committed to customer satisfaction. The following refund
+terms apply to all subscription plans:
+
+- Monthly subscriptions: Full refund within 7 days of the most recent billing
+  date. No refund is issued after 7 days.
+- Annual subscriptions: Full refund within 30 days of the initial purchase or
+  renewal date. After 30 days, a pro-rated refund may be issued at the
+  discretion of a human supervisor.
+- Refund requests for annual subscriptions ALWAYS require approval from a
+  human supervisor before processing.
+- Refunds are processed within 5–7 business days to the original payment method.
+- Customers may submit refund requests via the support portal or by contacting
+  the billing department directly.
+- If a refund is denied, the customer may escalate the request to a senior
+  supervisor or account manager.
+
+2. CANCELLATION POLICY
+----------------------
+- Customers may cancel their subscription at any time through Settings >
+  Subscription > Cancel Plan.
+- Monthly plan cancellations take effect at the end of the current billing cycle.
+- Annual plan cancellations: If cancelled within 30 days of purchase, a full
+  refund is issued. After 30 days, a cancellation fee equivalent to one month's
+  subscription cost may apply.
+- Subscription cancellation requests submitted through the support system
+  REQUIRE human supervisor approval before they are processed.
+- Upon cancellation, customer data is retained for 90 days, after which it is
+  permanently deleted unless the customer reactivates their account.
+
+3. ACCOUNT CLOSURE POLICY
+--------------------------
+- Account closure is permanent and results in the deletion of all customer data,
+  billing records, and interaction history after a 30-day grace period.
+- Account closure requests must be submitted in writing (via the support portal)
+  and REQUIRE approval from a human supervisor.
+- After closure approval, the customer receives a confirmation email and has
+  7 days to reverse the decision before the account is permanently closed.
+- Closed accounts cannot be reopened. A new account must be created if the
+  customer wishes to return.
+
+4. COMPENSATION POLICY
+-----------------------
+- Compensation may be offered in the form of account credits, extended
+  subscription periods, or partial refunds in cases where service disruptions,
+  billing errors, or significant product issues are verified.
+- All compensation requests REQUIRE approval from a human supervisor.
+- The standard compensation for a verified service outage exceeding 4 hours is
+  a 1-day account credit proportional to the customer's monthly subscription.
+- Compensation for data loss or security incidents is reviewed on a case-by-case
+  basis by senior management.
+
+5. ESCALATION TO MANAGEMENT
+----------------------------
+- Customers who are dissatisfied with the initial support response may request
+  escalation to a senior supervisor or account manager.
+- All escalation requests REQUIRE human supervisor review before they are
+  actioned.
+- Response time for escalated cases is within 2 business days.
+- Escalation requests should clearly state the reason for escalation and the
+  desired resolution.
+
+6. DATA PRIVACY POLICY
+-----------------------
+- ABC Technologies complies with GDPR and applicable data protection laws.
+- Customer data is never sold to third parties.
+- Customers may request a copy of their data at any time via Settings >
+  Privacy > Download My Data.
+- Data deletion requests are processed within 30 days.
+
+7. SUPPORT HOURS
+----------------
+- Standard support: Monday–Friday, 9 AM – 6 PM (customer's local time).
+- Priority support (Professional and Enterprise plans): 24/7 via live chat and
+  dedicated phone line.
+- Emergency technical support for critical outages: 24/7 for Enterprise plans.
+
+8. ACCEPTABLE USE POLICY
+-------------------------
+- The ABC Technologies platform may not be used for illegal activities,
+  spamming, or storing prohibited content.
+- Violations of the acceptable use policy may result in immediate account
+  suspension without refund.

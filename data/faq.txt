@@ -1,0 +1,151 @@
+ABC Technologies — Frequently Asked Questions (FAQ)
+=====================================================
+
+ACCOUNT MANAGEMENT
+------------------
+
+Q: How do I reset my password?
+A: Click the "Forgot Password" link on the login page at app.abctechnologies.com.
+   Enter your registered email address and you will receive a password reset link
+   within a few minutes. The link expires after 30 minutes. If you don't see the
+   email, check your spam folder. If you still don't receive it, contact account
+   support at support@abctechnologies.com.
+
+Q: How do I update my profile information (name, phone number, etc.)?
+A: Go to Settings > Profile. You can update your name, phone number, and profile
+   picture from this page. Click "Save Changes" when done.
+
+Q: How do I change my email address?
+A: Go to Settings > Profile > Change Email. Enter your new email address and
+   confirm. A verification link will be sent to both your old and new email
+   addresses. Both must be verified for the change to take effect.
+
+Q: How do I activate my account after registration?
+A: After registration, you will receive an activation email. Click the activation
+   link in the email. The link is valid for 24 hours. If it expires, log in and
+   request a new activation email from the login page.
+
+Q: How do I deactivate or close my account?
+A: Account deactivation pauses your subscription and hides your data; you can
+   reactivate later. Account closure is permanent. To request either, contact
+   support at support@abctechnologies.com. Both account closure and deactivation
+   require human supervisor approval before processing.
+
+Q: What happens to my data after account closure?
+A: Your data is retained for 30 days after the closure request is approved, during
+   which time you can reverse the decision. After 30 days, all data is permanently
+   deleted in compliance with our data privacy policy.
+
+BILLING AND PAYMENTS
+---------------------
+
+Q: How do I view my invoices?
+A: Go to Settings > Billing > Invoices. All past invoices are listed and can be
+   downloaded as PDF files.
+
+Q: What payment methods are accepted?
+A: We accept Visa, MasterCard, American Express, and PayPal. Bank transfers are
+   available for Enterprise annual plans.
+
+Q: How do I update my payment method?
+A: Go to Settings > Billing > Payment Methods. Add a new card or link a PayPal
+   account. Your new payment method will be used for the next billing cycle.
+
+Q: When am I billed?
+A: Monthly plans: billed on the same date each month (your subscription start date).
+   Annual plans: billed once per year on the subscription start date.
+
+Q: How do I request a refund?
+A: Refund requests must be submitted via the support portal or by contacting the
+   billing department. Monthly plan refunds are eligible within 7 days of billing.
+   Annual plan refunds are eligible within 30 days of billing. All annual refund
+   requests require supervisor approval and are processed within 5–7 business days.
+
+Q: How do I cancel my subscription?
+A: Go to Settings > Subscription > Cancel Plan. Follow the steps to confirm.
+   Monthly plan cancellations take effect at the end of the current billing cycle.
+   Annual plan cancellations may incur a cancellation fee after 30 days.
+
+Q: Why was I charged after cancelling?
+A: If you cancelled after the billing date for the current cycle, you were charged
+   for that cycle. Your subscription remains active until the end of the paid period.
+   Contact billing support if you believe you were incorrectly charged.
+
+SUBSCRIPTION AND PLANS
+-----------------------
+
+Q: What plans are available?
+A: ABC Technologies offers three plans:
+   - Starter: $29/month — up to 5 users, 10 GB storage, email support.
+   - Professional: $79/month — up to 25 users, 100 GB storage, priority support.
+   - Enterprise: $199/month — unlimited users, 1 TB storage, 24/7 support.
+   All plans include a 14-day free trial. Annual billing saves 20%.
+
+Q: How do I upgrade my plan?
+A: Go to Settings > Subscription > Change Plan. Select your new plan. The price
+   difference is prorated for the remainder of your billing cycle.
+
+Q: Can I downgrade my plan?
+A: Yes. Go to Settings > Subscription > Change Plan and select a lower tier.
+   The downgrade takes effect at the start of the next billing cycle.
+
+Q: Is there a free trial?
+A: Yes. All plans include a 14-day free trial with no credit card required. Trial
+   accounts have access to all Professional Plan features.
+
+TECHNICAL QUESTIONS
+--------------------
+
+Q: Which browsers are supported?
+A: Google Chrome (v110+), Mozilla Firefox (v108+), and Microsoft Edge (v110+).
+   Safari is partially supported; we recommend Chrome for the best experience.
+
+Q: What file types can I upload?
+A: Supported file types: PDF, DOCX, XLSX, PNG, JPG, CSV, TXT, ZIP.
+   Maximum file size: 50 MB per upload.
+
+Q: The application is slow. What should I do?
+A: Try clearing your browser cache, closing unused tabs, and checking your internet
+   connection speed (minimum 5 Mbps recommended). If the issue persists, contact
+   technical support.
+
+Q: How do I integrate ABC Technologies with Slack?
+A: Go to Settings > Integrations > Slack > Connect. Follow the OAuth flow to
+   authorise the integration. You will then receive support notifications in Slack.
+
+Q: Where can I find API documentation?
+A: API documentation is available at docs.abctechnologies.com/api. You can generate
+   an API key from Settings > Developer > API Keys.
+
+SECURITY
+---------
+
+Q: How do I enable two-factor authentication (2FA)?
+A: Go to Settings > Security > Enable 2FA. Scan the QR code with Google Authenticator
+   or Authy and enter the confirmation code to activate 2FA.
+
+Q: Is my data secure?
+A: Yes. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). We are
+   SOC 2 Type II certified and GDPR compliant. We conduct quarterly third-party
+   security audits.
+
+Q: How do I report a security vulnerability?
+A: Email security@abctechnologies.com. We have a responsible disclosure policy and
+   aim to respond within 24 hours.
+
+CONTACTING SUPPORT
+-------------------
+
+Q: What are your support hours?
+A: Standard (Starter): Email support, Mon–Fri 9 AM – 6 PM local time.
+   Priority (Professional): Email + live chat, Mon–Fri, response within 4 hours.
+   Enterprise: 24/7 phone, chat, and email with a dedicated account manager.
+
+Q: How do I contact support?
+A: Use the in-app live chat (bottom-right of the screen), email
+   support@abctechnologies.com, or call +1-800-ABC-TECH (Enterprise only).
+
+Q: How do I escalate a support issue?
+A: If you are unsatisfied with the initial response, you can request escalation
+   to a senior supervisor. All escalations are reviewed and responded to within
+   2 business days. Escalation requests require human supervisor approval.

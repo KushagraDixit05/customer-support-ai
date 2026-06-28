@@ -1,0 +1,122 @@
+ABC Technologies — Pricing Guide
+=================================
+
+OVERVIEW
+--------
+ABC Technologies offers three subscription tiers: Starter, Professional, and
+Enterprise. All plans include a 14-day free trial with no credit card required.
+Annual billing provides a 20% discount compared to monthly billing.
+
+PLAN COMPARISON
+---------------
+
+┌──────────────────────┬───────────────┬─────────────────┬───────────────────┐
+│ Feature              │ Starter       │ Professional    │ Enterprise        │
+├──────────────────────┼───────────────┼─────────────────┼───────────────────┤
+│ Monthly Price        │ $29/month     │ $79/month       │ $199/month        │
+│ Annual Price         │ $279/year     │ $759/year       │ $1,910/year       │
+│ Users                │ Up to 5       │ Up to 25        │ Unlimited         │
+│ Storage              │ 10 GB         │ 100 GB          │ 1 TB              │
+│ Support              │ Email only    │ Priority email  │ 24/7 phone+chat   │
+│                      │               │ + live chat     │ + dedicated mgr   │
+│ API Access           │ No            │ Yes (5,000 req) │ Yes (unlimited)   │
+│ Custom Integrations  │ No            │ Limited (3)     │ Unlimited         │
+│ Analytics Dashboard  │ Basic         │ Advanced        │ Enterprise-grade  │
+│ SLA Uptime           │ 99.5%         │ 99.9%           │ 99.99%            │
+│ Dedicated Manager    │ No            │ No              │ Yes               │
+└──────────────────────┴───────────────┴─────────────────┴───────────────────┘
+
+STARTER PLAN — $29/month ($279/year)
+--------------------------------------
+Best for: Freelancers, small teams, and businesses just getting started.
+
+Included:
+- Up to 5 user seats
+- 10 GB cloud storage
+- Access to all core modules (CRM, task management, reporting)
+- Email-only customer support (response within 24 hours)
+- Basic analytics dashboard
+- 99.5% uptime SLA
+- 14-day free trial
+
+Not included:
+- API access
+- Custom integrations
+- Priority support
+- Advanced analytics
+
+PROFESSIONAL PLAN — $79/month ($759/year)
+-------------------------------------------
+Best for: Growing businesses and mid-size teams.
+
+Included:
+- Up to 25 user seats
+- 100 GB cloud storage
+- All Starter features, plus:
+- Priority email and live chat support (response within 4 hours)
+- API access (up to 5,000 requests/month)
+- Up to 3 custom third-party integrations (Slack, Salesforce, HubSpot, etc.)
+- Advanced analytics and reporting
+- Custom branding (logo on login page)
+- Role-based access control
+- 99.9% uptime SLA
+
+Not included:
+- Dedicated account manager
+- Unlimited API requests
+- 24/7 phone support
+
+ENTERPRISE PLAN — $199/month ($1,910/year)
+--------------------------------------------
+Best for: Large organisations, enterprises, and teams with complex workflows.
+
+Included:
+- Unlimited user seats
+- 1 TB cloud storage
+- All Professional features, plus:
+- 24/7 phone, email, and live chat support
+- Dedicated account manager
+- Unlimited API requests
+- Unlimited custom integrations
+- Single Sign-On (SSO) support
+- Advanced security: audit logs, IP allowlisting, 2FA enforcement
+- Enterprise-grade analytics with custom report builder
+- Custom SLA agreements
+- 99.99% uptime SLA
+- On-boarding and training sessions included
+
+ADD-ONS (available for all plans)
+-----------------------------------
+- Extra Storage: $10/month per 50 GB
+- Additional Users (Starter): $5/user/month beyond the 5-seat limit
+- Premium Support Upgrade: $50/month (adds phone support to Starter/Professional)
+- Data Backup & Recovery: $15/month (daily automated backups + 30-day retention)
+
+FREE TRIAL
+----------
+- All plans include a 14-day free trial.
+- No credit card is required to start the trial.
+- Trial accounts have access to all Professional Plan features.
+- At the end of the trial, choose a plan to continue or your account will be
+  paused (data retained for 30 days).
+
+BILLING AND PAYMENT
+--------------------
+- Accepted payment methods: Visa, MasterCard, American Express, PayPal.
+- Invoices are generated automatically on each billing date.
+- Invoices can be downloaded from Settings > Billing > Invoices.
+- For annual plans, the full amount is billed upfront.
+- Taxes may apply depending on your region.
+
+UPGRADES AND DOWNGRADES
+------------------------
+- Upgrade at any time: the price difference is prorated for the remainder of
+  the billing cycle.
+- Downgrade at any time: takes effect at the start of the next billing cycle.
+- Switching from monthly to annual: discount applied immediately.
+
+EDUCATIONAL AND NON-PROFIT DISCOUNTS
+--------------------------------------
+- Verified educational institutions and registered non-profits receive a 30%
+  discount on all plans.
+- Contact sales@abctechnologies.com to request a discount code.
